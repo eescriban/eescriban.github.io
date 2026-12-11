@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <!-- viewport: necessari per al disseny responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jocs Java · Portfolio · Enrique</title>
+  <meta name="description" content="El meu joc de caixes, fet en Java i passat a JavaScript, i un RPG de combats per torns que arribarà aviat.">
+  <link rel="icon" href="imatges/favicon.svg" type="image/svg+xml">
+
+  <!-- Icones (venen amb la plantilla FolioOne) -->
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- El meu CSS, el mateix per a totes les pàgines -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- CAPÇALERA + MENÚ DE NAVEGACIÓ (igual a totes les pàgines) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><i class="bi bi-cup-hot-fill" aria-hidden="true"></i>portfolio<span>.java</span></a>
+
+      <nav aria-label="Menú principal">
+        <ul class="nav-list" id="menu-llista">
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="jocs.html" aria-current="page">Jocs Java</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn nav-toggle" type="button" aria-label="Obre o tanca el menú" aria-controls="menu-llista" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTINGUT PRINCIPAL -->
+  <main>
+    <header class="page-title">
+      <div class="container container--games">
+        <h1>Els meus jocs</h1>
+        <p>Un joc que va començar a la consola de Java i que ara pots jugar aquí, i un altre que està en camí.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container container--games">
+        <div class="games games--flush">
+          <!-- Joc: Joc de caixes -->
+          <article class="game" id="caixes">
+            <div class="game__info">
+              <div class="game__head">
+                <h3>Joc de caixes</h3>
+                <span class="status status--done">Jugable</span>
+              </div>
+              <p>Un joc de 5 nivells: empeny les caixes (#) fins als botons (@) per obrir la porta i sortir del nivell. És un projecte personal de Java, traduït de Java a JavaScript.</p>
+              <h4 class="visually-hidden">Com es juga</h4>
+              <ul class="game__plan">
+              <li>Moviment amb WASD o fletxes (a mòbil, amb els botons)</li>
+              <li>R reinicia el nivell</li>
+              <li>Les caixes no es poden empènyer contra una paret ni contra una altra caixa</li>
+              </ul>
+              <button class="btn" type="button" data-joc="caixes"><i class="bi bi-controller" aria-hidden="true"></i> Jugar</button>
+            </div>
+            <div class="game__code">
+              <div class="terminal">
+                <div class="terminal__bar">Caixa.java</div>
+    <pre><code><span class="k">public void</span> <span class="f">colisioCaixa</span>(Pantalla p1, Jugador j1, <span class="k">int</span> direccio) {
+    <span class="k">switch</span> (direccio) {
+        <span class="k">case</span> 6:
+            <span class="k">if</span> (p1.<span class="f">getFormaPantalla</span>()[posF][posC + 1] != -1) {
+                <span class="k">this</span>.<span class="f">setPosCCaixa</span>(posC + 1); <span class="c">// moviment de la caixa</span>
+            }
+            <span class="k">break</span>;
+    }
+}</code></pre>
+              </div>
+            </div>
+            <!-- Escenari: aquí surt la versió en JavaScript (vegeu js/jocs.js) -->
+            <div class="game__stage" id="escenari-caixes" hidden></div>
+          </article>
+
+          <!-- Joc: RPG de combats per torns -->
+          <article class="game" id="rpg">
+            <div class="game__info">
+              <div class="game__head">
+                <h3>RPG de combats per torns</h3>
+                <span class="status status--wip">Pròximament</span>
+              </div>
+              <p>Un joc d'aventura a l'estil Pokémon: et mous per un mapa i, quan trobes un rival, comença un combat per torns. Encara en desenvolupament.</p>
+              <h4 class="visually-hidden">Com es juga</h4>
+              <ul class="game__plan">
+              <li>Moure't pel mapa com al joc de caixes</li>
+              <li>Combats per torns: atacar, objectes, canviar i fugir</li>
+              <li>Punts de salut (PS), atac i pujada de nivell</li>
+              </ul>
+              <button class="btn" type="button" disabled><i class="bi bi-hourglass-split" aria-hidden="true"></i> Pròximament</button>
+            </div>
+            <div class="game__code">
+              <div class="terminal">
+                <div class="terminal__bar">Combat.java (Provisional)</div>
+    <pre><code><span class="c">// Bucle de combat </span>
+<span class="k">while</span> (jugador.<span class="f">getPs</span>() &gt; 0 &amp;&amp; rival.<span class="f">getPs</span>() &gt; 0) {
+    <span class="c">// torn del jugador: atacar, objectes, canviar o fugir</span>
+    <span class="k">int</span> atk = jugador.<span class="f">atacar</span>(rival);
+    rival.<span class="f">rebreDany</span>(atk);
+    <span class="k">if</span> (rival.<span class="f">getPs</span>() &gt; 0) rival.<span class="f">atacar</span>(jugador);
+}</code></pre>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PEU DE PÀGINA -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <h2>Enrique Escribano</h2>
+          <p>Estudiant i desenvolupador Java. Aquest lloc recull els meus projectes personals i les meves competències professionals.</p>
+        </div>
+        <div>
+          <h2>Mapa del lloc</h2>
+          <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="jocs.html">Jocs Java</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Enllaços externs</h2>
+          <ul>
+            <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://docs.oracle.com/en/java/" target="_blank" rel="noopener">Documentació de Java <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://developer.mozilla.org/ca/" target="_blank" rel="noopener">MDN Web Docs <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+         <p>© 2026 Enrique Escribano · Projecte Web · Base visual: plantilla <a href="https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/" target="_blank" rel="noopener">FolioOne</a> de BootstrapMade</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/jocs.js"></script>
+</body>
+</html>

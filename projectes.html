@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <!-- viewport: necessari per al disseny responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projectes · Portfolio · Enrique</title>
+  <meta name="description" content="Taula amb els projectes de Java i web desenvolupats i el seu estat actual.">
+  <link rel="icon" href="imatges/favicon.svg" type="image/svg+xml">
+
+  <!-- Icones (venen amb la plantilla FolioOne) -->
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- El meu CSS, el mateix per a totes les pàgines -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- CAPÇALERA + MENÚ DE NAVEGACIÓ (igual a totes les pàgines) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><i class="bi bi-cup-hot-fill" aria-hidden="true"></i>portfolio<span>.java</span></a>
+
+      <nav aria-label="Menú principal">
+        <ul class="nav-list" id="menu-llista">
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html" aria-current="page">Projectes</a></li>
+          <li><a href="jocs.html">Jocs Java</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn nav-toggle" type="button" aria-label="Obre o tanca el menú" aria-controls="menu-llista" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTINGUT PRINCIPAL -->
+  <main>
+    <header class="page-title">
+      <div class="container">
+        <h1>Projectes</h1>
+        <p>Els projectes que he fet fins ara.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <!-- Taula amb thead, tbody i cel·les th. En mòbil es transforma en targetes (vegeu styles.css) -->
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Projectes i estat de desenvolupament. Els jocs estan descrits a la pàgina <a href="jocs.html">Jocs Java</a>.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Projecte</th>
+                <th scope="col">Tecnologia</th>
+                <th scope="col">Tipus</th>
+                <th scope="col">Estat</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Joc de caixes</th>
+                <td data-label="Tecnologia">Java → JavaScript</td>
+                <td data-label="Tipus">Joc de 5 nivells</td>
+                <td data-label="Estat"><span class="status status--done">Finalitzat</span></td>
+              </tr>
+              <tr>
+                <th scope="row">RPG de combats per torns</th>
+                <td data-label="Tecnologia">JavaScript</td>
+                <td data-label="Tipus">Joc</td>
+                <td data-label="Estat"><span class="status status--wip">Pròximament</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Portfoli web</th>
+                <td data-label="Tecnologia">HTML5, CSS3, JS</td>
+                <td data-label="Tipus">Lloc web</td>
+                <td data-label="Estat"><span class="status status--done">Finalitzat</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="com-treballo">
+      <div class="container layout-2col">
+        <article class="layout-2col__main">
+          <h2 id="com-treballo">Mètodes de treball</h2>
+          <p>Especialització en desenvolupament Java utilitzant IntelliJ Idea, programació utilitzant diversos mètodes, classes i un gran enfoc en l'optimització del codi.</p>
+        </article>
+        <aside class="layout-2col__side aside-box" aria-label="Llegenda">
+          <h2>Llegenda</h2>
+          <p><span class="status status--done">Finalitzat</span> Jugable o publicat.</p>
+          <p><span class="status status--wip">Pròximament</span> En desenvolupament.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- PEU DE PÀGINA -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <h2>Enrique Escribano</h2>
+          <p>Estudiant i desenvolupador Java. Aquest lloc recull els meus projectes personals i les meves competències professionals.</p>
+        </div>
+        <div>
+          <h2>Mapa del lloc</h2>
+          <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="jocs.html">Jocs Java</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Enllaços externs</h2>
+          <ul>
+            <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://docs.oracle.com/en/java/" target="_blank" rel="noopener">Documentació de Java <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://developer.mozilla.org/ca/" target="_blank" rel="noopener">MDN Web Docs <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Enrique Escribano · Projecte Web · Base visual: plantilla <a href="https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/" target="_blank" rel="noopener">FolioOne</a> de BootstrapMade</p>
+      </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

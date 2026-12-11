@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <!-- viewport: necessari per al disseny responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacte · Portfolio · Enrique</title>
+  <meta name="description" content="Formulari de contacte demostratiu amb validació HTML5.">
+  <link rel="icon" href="imatges/favicon.svg" type="image/svg+xml">
+
+  <!-- Icones (venen amb la plantilla FolioOne) -->
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- El meu CSS, el mateix per a totes les pàgines -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- CAPÇALERA + MENÚ DE NAVEGACIÓ (igual a totes les pàgines) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><i class="bi bi-cup-hot-fill" aria-hidden="true"></i>portfolio<span>.java</span></a>
+
+      <nav aria-label="Menú principal">
+        <ul class="nav-list" id="menu-llista">
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="jocs.html">Jocs Java</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html" aria-current="page">Contacte</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn nav-toggle" type="button" aria-label="Obre o tanca el menú" aria-controls="menu-llista" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTINGUT PRINCIPAL -->
+  <main>
+    <header class="page-title">
+      <div class="container">
+        <h1>Contacte</h1>
+        <p>Tens una pregunta o vols comentar un projecte? Escriu-me.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container layout-2col">
+        <div class="layout-2col__main">
+          <p class="notice"><i class="bi bi-info-circle" aria-hidden="true"></i>
+            <span>Formulari provisional, es comproven les dades però no hi ha enviament d'aquestes.</span></p>
+          <p class="form-intro">Els camps marcats amb <span class="req" aria-hidden="true">*</span><span class="visually-hidden">asterisc</span> són obligatoris.</p>
+
+          <form class="form" id="form-contacte" action="#" method="post">
+            <div class="form-row">
+              <div class="field">
+                <label for="nom">Nom <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="nom" name="nom" required minlength="2" maxlength="40"
+                       pattern="[A-Za-zÀ-ÖØ-öø-ÿ·' \-]{2,40}" autocomplete="given-name"
+                       placeholder="Franc" aria-describedby="nom-ajuda nom-error">
+                <span class="hint" id="nom-ajuda">Només lletres, entre 2 i 40 caràcters.</span>
+                <span class="error-msg" id="nom-error">Escriu un nom vàlid (només lletres).</span>
+              </div>
+              <div class="field">
+                <label for="cognoms">Cognoms <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="cognoms" name="cognoms" required minlength="2" maxlength="60"
+                       pattern="[A-Za-zÀ-ÖØ-öø-ÿ·' \-]{2,60}" autocomplete="family-name"
+                       placeholder="Rosselló" aria-describedby="cognoms-error">
+                <span class="error-msg" id="cognoms-error">Escriu els teus cognoms (només lletres).</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="correu">Adreça electrònica <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="correu" name="correu" required maxlength="80" autocomplete="email"
+                     placeholder="nom@exemple.cat" aria-describedby="correu-ajuda correu-error">
+              <span class="hint" id="correu-ajuda">Format: nom@domini.cat</span>
+              <span class="error-msg" id="correu-error">Introdueix una adreça de correu vàlida.</span>
+            </div>
+
+            <div class="field">
+              <label for="assumpte">Assumpte <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="assumpte" name="assumpte" required minlength="5" maxlength="80"
+                     placeholder="Sobre el joc de caixes" aria-describedby="assumpte-error">
+              <span class="error-msg" id="assumpte-error">L'assumpte ha de tenir almenys 5 caràcters.</span>
+            </div>
+
+            <div class="field">
+              <label for="missatge">Missatge <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="missatge" name="missatge" required minlength="20" maxlength="500"
+                        placeholder="Escriu aquí el teu missatge…" aria-describedby="missatge-ajuda missatge-error"></textarea>
+              <span class="hint" id="missatge-ajuda">Entre 20 i 500 caràcters · <span id="comptador">0 / 500</span></span>
+              <span class="error-msg" id="missatge-error">El missatge ha de tenir almenys 20 caràcters.</span>
+            </div>
+
+            <div class="btn-group btn-group--flush">
+              <button class="btn" type="submit"><i class="bi bi-send" aria-hidden="true"></i> Envia el missatge</button>
+              <button class="btn btn--ghost" type="reset">Esborra</button>
+            </div>
+            <!-- Missatge de resultat; role="status" perquè els lectors de pantalla el llegeixin -->
+            <p class="form-status" id="form-estat" role="status"></p>
+          </form>
+        </div>
+
+        <aside class="layout-2col__side aside-box" aria-label="Altres vies de contacte">
+          <h2>Altres vies</h2>
+          <p><i class="bi bi-github" aria-hidden="true"></i> <a href="https://github.com/eescriban" target="_blank" rel="noopener">GitHub</a></p>
+          <p><i class="bi bi-linkedin" aria-hidden="true"></i> <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></p>
+          <p><i class="bi bi-envelope-at" aria-hidden="true"></i> eescriban@ies-eugeni.cat</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- PEU DE PÀGINA -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <h2>Nom Cognoms</h2>
+          <p>Estudiant i desenvolupador Java. Aquest lloc recull els meus projectes personals i les meves competències professionals.</p>
+        </div>
+        <div>
+          <h2>Mapa del lloc</h2>
+          <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="jocs.html">Jocs Java</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Enllaços externs</h2>
+          <ul>
+            <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://docs.oracle.com/en/java/" target="_blank" rel="noopener">Documentació de Java <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://developer.mozilla.org/ca/" target="_blank" rel="noopener">MDN Web Docs <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+         <p>© 2026 Enrique Escribano · Projecte Web · Base visual: plantilla <a href="https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/" target="_blank" rel="noopener">FolioOne</a> de BootstrapMade</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <!-- viewport: necessari per al disseny responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeria · Portfolio · Enrique</title>
+  <meta name="description" content="Galeria d'imatges dels meus projectes en Java: terminals, codi, diagrames i control de versions.">
+  <link rel="icon" href="imatges/favicon.svg" type="image/svg+xml">
+
+  <!-- Icones (venen amb la plantilla FolioOne) -->
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- El meu CSS, el mateix per a totes les pàgines -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- CAPÇALERA + MENÚ DE NAVEGACIÓ (igual a totes les pàgines) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><i class="bi bi-cup-hot-fill" aria-hidden="true"></i>portfolio<span>.java</span></a>
+
+      <nav aria-label="Menú principal">
+        <ul class="nav-list" id="menu-llista">
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="jocs.html">Jocs Java</a></li>
+          <li><a href="galeria.html" aria-current="page">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn nav-toggle" type="button" aria-label="Obre o tanca el menú" aria-controls="menu-llista" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTINGUT PRINCIPAL -->
+  <main>
+    <header class="page-title">
+      <div class="container">
+        <h1>Galeria</h1>
+        <p>Captures i esquemes del meu treball amb Java. Fes clic en una imatge per ampliar-la.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <!-- Galeria amb Flexbox: 3 columnes (PC), 2 (tauleta), 1 (mòbil) -->
+        <ul class="gallery">
+          <li class="gallery__item">
+            <figure>
+              <button class="gallery__btn" type="button" aria-label="Amplia la imatge: Joc de caixes: nivell 1">
+                <img src="imatges/galeria-01.svg" alt="Tauler del nivell 1 del joc de caixes dibuixat amb text: el jugador, una caixa, un botó i les parets." width="800" height="600" loading="lazy">
+              </button>
+              <figcaption>Joc de caixes: nivell 1</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item">
+            <figure>
+              <button class="gallery__btn" type="button" aria-label="Amplia la imatge: Joc de caixes: nivell 3">
+                <img src="imatges/galeria-02.svg" alt="Tauler del nivell 3 del joc de caixes amb dues caixes, dos botons i un laberint de parets." width="800" height="600" loading="lazy">
+              </button>
+              <figcaption>Joc de caixes: nivell 3</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item">
+            <figure>
+              <button class="gallery__btn" type="button" aria-label="Amplia la imatge: Joc de caixes: nivell 5">
+                <img src="imatges/galeria-03.svg" alt="Tauler del nivell 5 del joc de caixes amb dues caixes, dos botons i passadissos estrets." width="800" height="600" loading="lazy">
+              </button>
+              <figcaption>Joc de caixes: nivell 5</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item">
+            <figure>
+              <button class="gallery__btn" type="button" aria-label="Amplia la imatge: Colisió de la caixa">
+                <img src="imatges/galeria-04.svg" alt="Codi Java del mètode colisioCaixa de la classe Caixa: la caixa es mou si no hi ha una paret al davant." width="800" height="600" loading="lazy">
+              </button>
+              <figcaption>Colisió de la caixa</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item">
+            <figure>
+              <button class="gallery__btn" type="button" aria-label="Amplia la imatge: Moure amb el teclat">
+                <img src="imatges/galeria-05.svg" alt="Codi Java del Main amb el KeyListener que llegeix les tecles per canviar la direcció del jugador." width="800" height="600" loading="lazy">
+              </button>
+              <figcaption>Moure amb el teclat</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item">
+            <figure>
+              <button class="gallery__btn" type="button" aria-label="Amplia la imatge: Generar el tauler">
+                <img src="imatges/galeria-06.svg" alt="Codi Java del mètode pantalla1 de la classe Pantalla, que crea la matriu i les parets de la vora." width="800" height="600" loading="lazy">
+              </button>
+              <figcaption>Generar el tauler</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Visor ampliat: s'obre amb JavaScript i es pot tancar amb Esc -->
+    <dialog class="viewer" id="visor" aria-label="Imatge ampliada">
+      <figure>
+        <img src="" alt="">
+        <figcaption></figcaption>
+      </figure>
+      <button class="btn viewer__close" type="button">Tanca</button>
+    </dialog>
+  </main>
+
+  <!-- PEU DE PÀGINA -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <h2>Enrique Escribano</h2>
+          <p>Estudiant i desenvolupador Java. Aquest lloc recull els meus projectes personals i les meves competències professionals.</p>
+        </div>
+        <div>
+          <h2>Mapa del lloc</h2>
+          <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="jocs.html">Jocs Java</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Enllaços externs</h2>
+          <ul>
+            <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://docs.oracle.com/en/java/" target="_blank" rel="noopener">Documentació de Java <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://developer.mozilla.org/ca/" target="_blank" rel="noopener">MDN Web Docs <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Enrique Escribano · Projecte Web · Base visual: plantilla <a href="https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/" target="_blank" rel="noopener">FolioOne</a> de BootstrapMade</p>
+      </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <!-- viewport: necessari per al disseny responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre mi · Portfolio · Enrique</title>
+  <meta name="description" content="Qui sóc, què estic estudiant i quines tecnologies faig servir com a desenvolupador Java.">
+  <link rel="icon" href="imatges/favicon.svg" type="image/svg+xml">
+
+  <!-- Icones (venen amb la plantilla FolioOne) -->
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- El meu CSS, el mateix per a totes les pàgines -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- CAPÇALERA + MENÚ DE NAVEGACIÓ (igual a totes les pàgines) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><i class="bi bi-cup-hot-fill" aria-hidden="true"></i>portfolio<span>.java</span></a>
+
+      <nav aria-label="Menú principal">
+        <ul class="nav-list" id="menu-llista">
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html" aria-current="page">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="jocs.html">Jocs Java</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn nav-toggle" type="button" aria-label="Obre o tanca el menú" aria-controls="menu-llista" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTINGUT PRINCIPAL -->
+  <main>
+    <header class="page-title">
+      <div class="container">
+        <h1>Sobre mi</h1>
+        <p>Estudiant de programació.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container layout-2col">
+        <!-- Contingut principal -->
+        <article class="layout-2col__main">
+          <h2>Hola, sóc Enrique Escribano</h2>
+          <p>Sóc estudiant de desenvolupament d'aplicacions multiplataforma i m'estic formant com a desenvolupador especialitzat en Java. En aquesta pàgina pots trobar els meus projectes de Java portats a la web.</p>
+          <p>Tinc també formació en HTML, CSS3 i JS per a crear i adaptar pàgines web, com ara aquesta.</p>
+
+          <h2>Trajectòria com a programador</h2>
+          <ol class="timeline">
+            <li><strong>Primer pas</strong><br>Programació estructurada en Java: variables, condicionals, bucles principals i entrada per consola.</li>
+            <li><strong>Ara</strong><br>Programació orientada a objectes i jocs bàsics en consola i web. Aprenent HTML, CSS, JavaScript i Bases de dades.</li>
+            <li><strong>Següent</strong><br>Herències, Polimorfismes, JavaFX i conceptes avançats de Java, desenvolupar diversos projectes, que estaran disponibles en aquesta web.</li>
+          </ol>
+
+          <h2>Competències</h2>
+          <ul class="tags" aria-label="Llista de tecnologies">
+            <li>Java</li><li>POO</li><li>Mètodes</li><li>Git</li><li>GitHub</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>VS Code</li>
+          </ul>
+        </article>
+
+        <!-- Barra lateral -->
+        <aside class="layout-2col__side" aria-label="Dades ràpides">
+          <div class="aside-box">
+            <h2>Dades ràpides</h2>
+            <dl>
+              <dt>Rol</dt><dd>Java developer (en formació)</dd>
+              <dt>Idiomes</dt><dd>Català, castellà, anglès</dd>
+              <dt>Interessos</dt><dd>Programació, videojocs, web</dd>
+            </dl>
+            <a class="btn" href="contacte.html">Escriu-me</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- PEU DE PÀGINA -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <h2>Enrique Escribano</h2>
+          <p>Estudiant i desenvolupador Java. Aquest lloc recull els meus projectes personals i les meves competències professionals.</p>
+        </div>
+        <div>
+          <h2>Mapa del lloc</h2>
+          <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="jocs.html">Jocs Java</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Enllaços externs</h2>
+          <ul>
+            <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://docs.oracle.com/en/java/" target="_blank" rel="noopener">Documentació de Java <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://developer.mozilla.org/ca/" target="_blank" rel="noopener">MDN Web Docs <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Enrique Escribano · Projecte Web · Base visual: plantilla <a href="https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/" target="_blank" rel="noopener">FolioOne</a> de BootstrapMade</p>
+      </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

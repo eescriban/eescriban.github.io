@@ -1,11 +1,148 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <!-- Viewport: necessari per a responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inici · Portfolio · Enrique</title>
+  <meta name="description" content="Portfolio personal d'un estudiant i desenvolupador Java: projectes, jocs de consola i galeria.">
+  <link rel="icon" href="imatges/favicon.svg" type="image/svg+xml">
+
+  <!-- Icones -->
+  <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <!-- CSS, el mateix per a totes les pàgines -->
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-<h1>Hola, pàgina de prova</h1>
+  <!-- CAPÇALERA + MENÚ DE NAVEGACIÓ (igual a totes les pàgines) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><i class="bi bi-cup-hot-fill" aria-hidden="true"></i>portfolio<span>.java</span></a>
+
+      <nav aria-label="Menú principal">
+        <ul class="nav-list" id="menu-llista">
+          <li><a href="index.html" aria-current="page">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="jocs.html">Jocs Java</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-tools">
+        <button class="icon-btn nav-toggle" type="button" aria-label="Obre o tanca el menú" aria-controls="menu-llista" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTINGUT PRINCIPAL -->
+  <main>
+    <!-- PORTADA: presentació + terminal amb codi Java -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__hello">// Hello, World!</p>
+          <h1>Enrique Escribano</h1>
+          <p class="hero__role">Java developer · Estudiant</p>
+          <p>Hola! Soc un estudiant, principalment de Java, enfocat en el pensament lògic darrere de cada línea de codi. En aquesta web pots trobar informació sobre mi i els meus projectes personals.</p>
+          <div class="btn-group">
+            <a class="btn" href="jocs.html"><i class="bi bi-controller" aria-hidden="true"></i> Veure els jocs</a>
+            <a class="btn btn--ghost" href="contacte.html">Contacta'm</a>
+          </div>
+        </div>
+
+        <div class="hero__code">
+          <div class="terminal">
+            <div class="terminal__bar">Perfil.java</div>
+    <pre><code><span class="k">public class</span> Perfil {
+    <span class="k">static void</span> <span class="f">main</span>(String[] args) {
+        String rol    = <span class="s">"Java developer"</span>;
+        String estat  = <span class="s">"Estudiant"</span>;
+        <span class="c">// Sempre aprenent</span>
+        System.out.<span class="f">println</span>(<span class="s">"Hola, "</span> + rol);
+    }
+}
+$ java Perfil
+Hola, Java developer</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUÈ FAIG: tres targetes amb Flexbox -->
+    <section class="section section--alt" aria-labelledby="que-faig">
+      <div class="container">
+        <h2 id="que-faig">Què estic fent?</h2>
+        <p class="section__intro">Enfocs principals en els estudis actuals.</p>
+        <div class="cards">
+          <article class="card">
+            <i class="bi bi-terminal" aria-hidden="true"></i>
+            <h3>Programació en Java</h3>
+            <p>Classes i objectes, llistes, errors i programes de consola.</p>
+          </article>
+          <article class="card">
+            <i class="bi bi-window-stack" aria-hidden="true"></i>
+            <h3>Desenvolupament web</h3>
+            <p>HTML5, CSS amb Flexbox i JavaScript per donar vida a les pàgines.</p>
+          </article>
+          <article class="card">
+            <i class="bi bi-git" aria-hidden="true"></i>
+            <h3>Eines de treball</h3>
+            <p>Git i GitHub per al control de versions, Visual Studio Code i IntelliJ Idea com a editors de codi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTACAT: enllaç a la pàgina de jocs -->
+    <section class="section" aria-labelledby="destacat">
+      <div class="container">
+        <aside class="notice">
+          <i class="bi bi-controller" aria-hidden="true"></i>
+          <div>
+            <h2 id="destacat">Tens ganes de provar algun projecte personal?</h2>
+            <p>Un joc de consola de físiques de caixes disponible ara per a web, pròximament inclouré més projectes personals que es troben actualment en desenvolupament. <a href="jocs.html">Vull jugar!</a></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- PEU DE PÀGINA -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <h2>Enrique Escribano</h2>
+          <p>Estudiant i desenvolupador Java. Aquest lloc recull els meus projectes personals i les meves competències professionals.</p>
+        </div>
+        <div>
+          <h2>Mapa del lloc</h2>
+          <ul>
+          <li><a href="index.html">Inici</a></li>
+          <li><a href="sobre-mi.html">Sobre mi</a></li>
+          <li><a href="projectes.html">Projectes</a></li>
+          <li><a href="jocs.html">Jocs Java</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="contacte.html">Contacte</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Enllaços externs</h2>
+          <ul>
+            <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://docs.oracle.com/en/java/" target="_blank" rel="noopener">Documentació de Java <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+            <li><a href="https://developer.mozilla.org/ca/" target="_blank" rel="noopener">MDN Web Docs <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Enrique Escribano · Projecte Web · Base visual: plantilla <a href="https://bootstrapmade.com/folioone-bootstrap-portfolio-website-template/" target="_blank" rel="noopener">FolioOne</a> de BootstrapMade</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
