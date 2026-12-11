@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Caixa.java">
+  <rect width="800" height="600" fill="#0a1116"/>
+  <rect width="800" height="48" fill="#16242d"/>
+  <circle cx="28" cy="24" r="8" fill="#ff5f57"/><circle cx="54" cy="24" r="8" fill="#febc2e"/><circle cx="80" cy="24" r="8" fill="#28c840"/>
+  <text x="400" y="30" text-anchor="middle" font-family="monospace" font-size="18" fill="#7d98a6">Caixa.java</text>
+  <text x="36" y="100" xml:space="preserve" font-family="monospace" font-size="17" fill="#cfe3ec"><tspan fill="#f89820">public</tspan> <tspan fill="#f89820">void</tspan> colisioCaixa(Pantalla p1, Jugador j1, <tspan fill="#f89820">int</tspan> direccio) {</text>
+  <text x="36" y="136" xml:space="preserve" font-family="monospace" font-size="17" fill="#cfe3ec">    <tspan fill="#f89820">switch</tspan> (direccio) {</text>
+  <text x="36" y="172" xml:space="preserve" font-family="monospace" font-size="17" fill="#cfe3ec">        <tspan fill="#f89820">case</tspan> 6:</text>
+  <text x="36" y="208" xml:space="preserve" font-family="monospace" font-size="17" fill="#cfe3ec">            <tspan fill="#f89820">if</tspan> (p1.getFormaPantalla()[posFCaixa][posCCaixa + 1] != -1</text>
+  <text x="36" y="244" xml:space="preserve" font-family="monospace" font-size="17" fill="#cfe3ec">                &amp;&amp; j1.getPosFJugador() == posFCaixa</text>
+  <text x="36" y="280" xml:space="preserve" font-family="monospace" font-size="17" fill="#cfe3ec">                &amp;&amp; j1.getPosCJugador() == posCCaixa) {</text>
+  <text x="36" y="316" xml:space="preserve" font-family="monospace" font-size="17" fill="#cfe3ec">                this.setPosCCaixa(this.getPosCCaixa() + 1);</text>
+  <text x="36" y="352" xml:space="preserve" font-family="monospace" font-size="17" fill="#cfe3ec">            }</text>
+  <text x="36" y="388" xml:space="preserve" font-family="monospace" font-size="17" fill="#cfe3ec">            <tspan fill="#f89820">break</tspan>;</text>
+  <text x="36" y="424" xml:space="preserve" font-family="monospace" font-size="17" fill="#cfe3ec">    }</text>
+  <text x="36" y="460" xml:space="preserve" font-family="monospace" font-size="17" fill="#cfe3ec">}</text>
+
+</svg>
